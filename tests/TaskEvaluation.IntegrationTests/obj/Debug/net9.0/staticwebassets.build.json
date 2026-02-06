@@ -1,0 +1,24 @@
+{
+  "Version": 1,
+  "Hash": "Khfk7xvg7yBl4ptCKzNnFsL6Ao59Q9ObH5IwW8B8hzI=",
+  "Source": "TaskEvaluation.IntegrationTests",
+  "BasePath": "_content/TaskEvaluation.IntegrationTests",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "c:\\Users\\Lucas Gabriel\\Downloads\\AssignmentEvaluation\\ProjectKadara\\TaskEvaluation\\TaskEvaluation\\TaskEvaluation.csproj",
+      "Version": 2,
+      "Source": "TaskEvaluation",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
